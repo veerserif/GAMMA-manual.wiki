@@ -48,3 +48,4 @@ This is a core feature of G.A.M.M.A.
 * Upgrading binoculars either crashes your game or permanently turns on NVG effect, making them unusable in daytime. There is no rollback.
 * Enabling repair delay in Settings > Gameplay causes crashes. Broken in Anomaly as well.
 * DX9 does not work for Anomaly. Use only DX11, DX10 or DX8.
+* Ultra-widescreen 21:9 resolutions are not officially supported and cause many visual errors with vertical sensitivity, FOV, scopes and the PDA.
