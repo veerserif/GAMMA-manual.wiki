@@ -77,13 +77,13 @@ Ammo Check requires both it and Mags Redux to be activated to work.
 
 # Heads-Up Display
 
-[<img src="https://github.com/cwylo/GAMMA-manual/blob/main/images/hud-3-annotated.jpg" alt="Heads-up display for G.A.M.M.A., annotated for commentary." width="800"/>](https://github.com/cwylo/GAMMA-manual/blob/main/images/hud-3-annotated.jpg)
+[<img src="https://github.com/veerserif/GAMMA-manual/blob/master/images/hud-3-annotated.jpg?raw=true" alt="Heads-up display for G.A.M.M.A., annotated for commentary." width="800"/>](https://github.com/veerserif/GAMMA-manual/blob/master/images/hud-3-annotated.jpg)
 
 The heads-up display consists of a few main elements - click the above screenshot for a larger image. 
 
 **Minimap**: This is disabled by default, but can be toggled on or off through the Mini Map Toggle mod (default keybind: `/`). When on, it shows a minimap, which is always centered on the player and rotates depending on the direction the player is looking. There is a ring around the player showing compass directions, with N in green, E in yellow, S in red and W in blue. If available, a red arrow will point in the direction of the currently active task waypoint.
 
-**Message log**: This can also be accessed through the "Messages" tab in the [[PDA]]. This is a scrolling feed of activities in the Zone, whether from other stalkers, or warnings and quest updates. Crucially, warnings to seek shelter or stay sheltered from psy-storms and emissions will be displayed here.
+**Message log**: This can also be accessed through the "Messages" tab in the [[PDA|Using the PDA]]. This is a scrolling feed of activities in the Zone, whether from other stalkers, or warnings and quest updates. Crucially, warnings to seek shelter or stay sheltered from psy-storms and emissions will be displayed here.
 
 **Body HUD**: The Body HUD is part of the [[health system|Health and wellness]]. It displays the player's psy-health, regular health (the paper-doll of the whole body), limb health, radiation and stamina. It can be cycled through three presets: labelled, unlabelled and off. 
 
@@ -101,8 +101,8 @@ The number on the right is the number of rounds left in your current magazine.
 
 **Icons**: G.A.M.M.A. uses Strogglet15's [Alternative Icons](https://www.moddb.com/mods/stalker-anomaly/addons/alticons). These icons inform players of current status effects. In order of low to high severity, icons will have a white, yellow or red border on them. Icons include:
 
-[<img src="https://github.com/cwylo/GAMMA-manual/blob/main/images/alt-icons-2.jpg" alt="An image explaining Strogglet15's Alternative Icons pack, option 2.">](https://www.moddb.com/mods/stalker-anomaly/addons/alticons)
+[<img src="https://github.com/veerserif/GAMMA-manual/blob/master/images/alt-icons-2.jpg?raw=true" alt="An image explaining Strogglet15's Alternative Icons pack, option 2.">](https://www.moddb.com/mods/stalker-anomaly/addons/alticons)
 
 * **Status** icons are always in white with a bold shadow, with colored corners depending on severity. **If you can see any of them**, it is time to address that particular need - whether it is radiation, thirst, hunger, sleep or health.
 * **Buff** icons mean some kind of positive effect is happening. Buff icons are outlined in white with no fill. From left to right in order, they indicate health regen, bleed halting, lowering radiation, carry weight boost and stamina boost.
-* **Boosters** are temporary damage resistances. They are always displayed against a solid black shield. From left to right the pictured boosters are for radiation resistance, acid resistance, and psy-resistance. Other forms include bullet/rupture damage (torso icon), impact damage (brick wall), fire resistance (flame), and electricity resistance (lightning bolt). These correspond to the icons found in the [[inventory screen|Inventory and PDA]].
+* **Boosters** are temporary damage resistances. They are always displayed against a solid black shield. From left to right the pictured boosters are for radiation resistance, acid resistance, and psy-resistance. Other forms include bullet/rupture damage (torso icon), impact damage (brick wall), fire resistance (flame), and electricity resistance (lightning bolt). These correspond to the icons found in the [[inventory screen|Inventory]].
