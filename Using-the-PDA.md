@@ -1,0 +1,1 @@
+Instead of a separate map screen and journal menu, G.A.M.M.A. has a PDA. This PDA is your map, your quest log, and your journal screen rolled into one, with the bonus of radio channels you can play in-game.
