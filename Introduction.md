@@ -37,8 +37,6 @@ A "modpack" is a pre-authored collection of mods. Generally speaking, modpacks a
 
 While modpack authors (at least, the responsible ones) should test their packs for stability, **no modpack can be guaranteed to be 100% stable with good performance**. Therefore you should be ready to do some of your own troubleshooting, and be willing to try to follow instructions extremely carefully and precisely to make the modpack run. There is always going to be a big difference between a professional game dev studio who can use existing software like Steam to make a one-click install-and-play process, and modpack authors who are essentially hobbyists doing this in their free time. It's best to adjust your expectations to fit too.
 
-## Mod-specific keybinds
-
 ## Things that G.A.M.M.A. can't change
 
 * Bugs that were in the original S.T.A.L.K.E.R. games such as negative damage resistance effects,
