@@ -109,7 +109,7 @@ Rupture damage comes from bullets, slashing attacks, and certain anomalies. For 
 
 Hunger, health, thirst and tiredness meters are in the same pane as resistances. The health meter is the one with the heart icon, and can be increased by using certain medical items, most commonly medkits. Going to a medic NPC (found in certain faction bases) and paying them to heal you can also completely fix your health. Standing next to a campfire also provides a very small health regen effect.
 
-Hunger is represented by the fork and spoon icon. Increase this by eating foods. Thirst is represented by the water drop, and can be increased with (non-alcoholic) drinks. Unlike other modern survival games, it is important to keep this full or close to full - even losing one or two bars out of five can already cause noticeable effects. A good rule of thumb is that if you can see the [[icon on your HUD|Keybinds-and-HUD#Icons]], it's time to eat or drink.
+Hunger is represented by the fork and spoon icon. Increase this by eating foods. Thirst is represented by the water drop, and can be increased with (non-alcoholic) drinks. Unlike other modern survival games, it is important to keep this full or close to full - even losing one or two bars out of five can already cause noticeable effects. A good rule of thumb is that if you can see the [[icon on your HUD|Keybinds-and-HUD#heads-up-display]], it's time to eat or drink.
 
 Similarly, tiredness is represented by the bed icon.
 
