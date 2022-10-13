@@ -97,11 +97,7 @@ Radiation damage is caused by radiation fields and certain artifacts (usually mo
 
 Psy damage comes from psy fields and certain mutants, as well as a certain anomaly. 
 
-Acid, electrical and fire damage are caused by different kinds of anomalies. Specifically:
-
-* Burners and Comets cause fire damage.
-* Fruit Punch, Gas and Gas Clouds cause acid damage.
-* Electro and Tesla anomalies cause electric damage.
+Acid, electrical and fire damage are caused by different kinds of anomalies. If it's green, it's acid. If it's blue, it's electric. If it's red, it's fire. Easy.
 
 Impact damage comes from certain mutant attacks (anything that looks like a bodyslam, headbutt or charge), certain anomalies, and fall damage. Think of it as similar to "blunt force trauma".
 
