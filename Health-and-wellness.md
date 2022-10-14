@@ -32,6 +32,14 @@ Not all post-heal items work on all body parts, so read the tooltip carefully be
 
 Alternatively, limbs can be healed by paying medics to completely heal you, or by going to sleep. Sleeping does not restore general health, only limb health.
 
+### Bleeding damage
+
+Bullets and slashing mutant attacks &ndash; basically, attacks that do Rupture damage &ndash; can cause bleeding damage. If you're bleeding, the edges of your screen will be red and pulsing.
+
+Stop bleeding by applying healing items that reduce bleeding (duh). Early-game, this will probably be a bandage or a tourniquet. Later on, tourniquets are still useful since they apply instantly, but higher-tier medkits also slow bleeding, as do certain meds.
+
+If bleeding is being reduced, you should see an icon in your HUD. <!--n.b. add image-->
+
 # Hunger and thirst
 
 You must also manage your hunger and thirst while you're in the Zone. Similar to other survival games, you must eat and drink appropriate items. Running low on thirst or hunger gradually damages you over time, and can result in death if you don't deal with the problem.
