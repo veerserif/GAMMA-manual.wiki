@@ -52,6 +52,9 @@ Players can use sleeping pills to increase their tiredness if they want to sleep
 
 Radiation works a little differently than hunger, thirst or tiredness. When standing in radiation patches, or if holding onto unshielded artifacts, players will slowly accumulate radiation. As radiation rises, you will start to lose health. External radiation in G.A.M.M.A. is more potent than in Anomaly, so make sure you have adequate radiation resistance especially before venturing to the more-irradiated north of the map.
 
+**Q**: How do I know I'm in a radiation field?<br/>
+There will be a film-grain-like effect in the background (most visible against the sky), you'll hear a crackling sound, you'll see a round radiation symbol icon in your [[HUD|Keybinds and HUD]], and you should see the radiation bar in Body HUD slowly start to rise.
+
 Radiation can be cured by using anti-radiation drugs, drinking vodka and purified water, sparkling water or beard tea, or by smoking cigarettes. Anti-radiation drugs tend to quickly cure many rads but incurs heavy hunger and tiredness penalties. Vodka and cigarettes work more slowly but the penalties are less steep than taking anti-rad drugs.
 
 > Vodka and cigarettes being able to slowly cure radiation poisoning in the base S.T.A.L.K.E.R. games is probably a reference to the old Soviet folk belief that [vodka or grain alcohol can cure or combat radiation poisoning](https://web.archive.org/web/20121026124958/https://www.slate.com/articles/news_and_politics/dispatches/features/2006/a_nuclear_family_vacation_in_russia/russia_strikes_back.html).
