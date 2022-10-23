@@ -6,9 +6,19 @@ One of G.A.M.M.A.'s core features is its reliance on crafting systems introduced
 
 # Tools
 
-There are three major categories of crafting gear: **tools**, **kits** and **parts**. 
+There are three major categories of crafting gear: **toolkits**, **weapon and armor kits** and **part repair kits**. 
 
-**Tools** come in five kinds: Basic, Advanced, Expert, Gunsmithing and Drugmaking. There is also a special "tool" which is the Artifact Melter, used specifically for artifact crafting. Each tool type gates crafting of an entire category of recipes - Basic tools allows you to create, repair and modify simple weapons and gear, Advanced and Expert kits allow you to fix better and better weapons and armor. Gunsmithing kits allow you to create your own ammo, and Drugmaking lets you create medical items.
+**Toolkits** come in five kinds: Basic, Advanced, Expert, Gunsmithing and Drugmaking. There is also a special "tool" which is the Artifact Melter, used specifically for artifact crafting. Each tool type gates crafting of an entire category of recipes - Basic tools allows you to create, repair and modify simple weapons and gear, Advanced and Expert kits allow you to fix better and better weapons and armor. Gunsmithing kits allow you to create your own ammo, and Drugmaking lets you create medical items.
+
+![An image of the five basic tool kits in GAMMA.](https://github.com/veerserif/GAMMA-manual/blob/master/images/crafting/toolkits.jpg?raw=true)<br/>
+*Left to right: Advanced, Gunsmithing, Basic, Drugmaking, Expert toolkits.*
+
+**Weapon and armor kits** come in several varieties, and differ by tier. There are six kinds of weapon kits: handgun, historic, advanced, army rifle, heavy and universal. The Universal kit is unique as it can be used to *repair* any weapon, but cannot be used in a workshop to replace parts inside guns. The Universal kit also cannot clean parts inside weapons, and can only be used on guns with a minimum condition of 20% or higher.
+
+There are four kinds of armor kits: light, medium, heavy and exo. These kits are used both to repair helmets and suits, and for use in a workshop to replace parts inside helmets and suits.
+
+![An image of all the weapon and armor kits in GAMMA.](https://github.com/veerserif/GAMMA-manual/blob/master/images/crafting/gearkits.jpg?raw=true)<br/>
+*Kits outlined in white are weapon kits. The "Helmet" kit shown here is not actually used in the game.*
 
 # Item repair
 
