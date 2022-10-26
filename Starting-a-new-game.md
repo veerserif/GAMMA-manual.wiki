@@ -1,0 +1,1 @@
+n.b. All difficulty modes should start with 25kg carry weight - every difficulty mode applies a x0.5 multiplier on the carry weight displayed in `Settings > Gameplay > Gameplay diff.`.
