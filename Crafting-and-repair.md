@@ -39,6 +39,8 @@ Gear repair kits for armor have different minimum condition thresholds, but all 
 
 ## Weapon repair
 
+Gun repair is fairly complex in G.A.M.M.A. Every gun is made up of three to five different **parts**, and separate from that, guns also have an **overall condition**. Low-condition guns, as well as guns with low-condition parts inside them, are more prone to jamming. Low-condition barrels also reduce the gun's damage.
+
 ### Repairing weapon condition
 
 ### Repairing weapon parts
