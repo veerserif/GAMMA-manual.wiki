@@ -39,7 +39,11 @@ Gear repair kits for armor have different minimum condition thresholds, but all 
 
 ## Weapon repair
 
-Gun repair is fairly complex in G.A.M.M.A. Every gun is made up of three to five different **parts**, and separate from that, guns also have an **overall condition**. Low-condition guns, as well as guns with low-condition parts inside them, are more prone to jamming. Low-condition barrels also reduce the gun's damage.
+Gun repair is fairly complex in G.A.M.M.A. Every gun is made up of three to five different **parts**, and separate from that, guns also have an **overall condition**. Part condition is meant to represent the quality of the parts in the gun, while overall gun condition is meant to represent how clean or well-maintained the gun is. 
+
+> Guns under 85% total condition have a chance of [causing damage to the parts inside](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-parts-overhaul) every time you shoot them. This is configurable in the "Weapon Parts Overhaul" MCM menu, along with other settings such as weapon degradation in the rain.
+
+Low-condition guns, as well as guns with low-condition parts inside them, are more prone to jamming. Low-condition barrels also reduce the gun's damage.
 
 ### Repairing weapon condition
 
