@@ -1,19 +1,18 @@
-== Weapon statistics ==
+## Weapon statistics
 
-=== Accuracy ===
+### Accuracy
 
-=== Flatness ===
+### Flatness
 
-=== Handling ===
+### Handling
 
-=== Recoil ===
+### Recoil
+
+## Understanding G.A.M.M.A. Ballistics
 
 
-== Understanding G.A.M.M.A. Ballistics ==
+## AI in Combat
 
-
-== AI in Combat ==
-
-== General tips ==
+## General tips
 
 * Do not stay still! The AI in G.A.M.M.A. is very good at flanking, locating you and punishing anyone hunkering down, either by suppressing and flanking or by using grenades.
