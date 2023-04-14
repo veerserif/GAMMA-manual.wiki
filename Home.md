@@ -1,4 +1,6 @@
 Welcome to the GAMMA-manual wiki!
+**NOT UPDATED FOR GAMMA 0.9**
+
 # Contents
 
 1. [Introduction](Introduction)
