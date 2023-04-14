@@ -2,7 +2,7 @@ One of G.A.M.M.A.'s core features is its reliance on crafting systems introduced
 
 # Useful links
 
-* Aldourien's visual repair guides for weapons and armor
+* Aldourien's visual repair guides for [weapons](https://discord.com/channels/912320241713958912/976570969768476753/978759412724420628) and [armor](https://discord.com/channels/912320241713958912/976570969768476753/978822134635827220)
 
 # Tools
 
@@ -46,6 +46,8 @@ Gun repair is fairly complex in G.A.M.M.A. Every gun is made up of three to five
 Low-condition guns, as well as guns with low-condition parts inside them, are more prone to jamming. Low-condition barrels also reduce the gun's damage.
 
 ### Repairing weapon condition
+
+Weapon condition can be increased using the appropriate gun cleaning kits and gun oil items. Different items have different thresholds - for example, the Dvojka gun oil cannot repair guns that are below 50% condition. Different items will increase gun condition by different amounts. You may also select "supportive materials" - these provide a boost to the amount of condition restored. Many items can act as a supportive material for repairs, even if they cannot fix a gun on their own.
 
 ### Repairing weapon parts
 
