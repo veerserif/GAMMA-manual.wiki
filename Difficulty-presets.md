@@ -1,0 +1,123 @@
+*Last updated 2023-04-14*
+
+G.A.M.M.A. comes with six difficulty presets, three for gameplay difficulty and three for progression difficulty. Since the in-game presets are only for Anomaly, you currently cannot change difficulty after starting a game. Below are the different difficulty settings reproduced in case you do want to tweak or change values after the start of a game.
+
+> **TIP**: You can hover over any setting for a tooltip that explains its effect.
+
+G.A.M.M.A. is balanced around the Hard/Survivalist presets.
+
+## Gameplay difficulty
+
+This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
+
+### Easy preset
+
+| Setting name | Value |
+| ------------ |-------|
+| Player Protection | Great |
+| Bullet Hit Power Factor | 1 |
+| Enemy Dispersion Base | 2.3 |
+| Enemy Dispersion Factor | 3.2 |
+| Stamina Loss Factor | 0.3 |
+| Max Carry Weight | 50 |
+| Radioactive Air During Daytime | Disabled |
+| Radiation Clicks (Geiger Counter Only) | Disabled |
+| Anomaly Detector Sound | Disabled |
+
+### Medium preset 
+
+| Setting name | Value |
+| ------------ |-------|
+| Player Protection | Good |
+| Bullet Hit Power Factor | 1 |
+| Enemy Dispersion Base | 2 |
+| Enemy Dispersion Factor | 2.2 |
+| Stamina Loss Factor | 0.3 |
+| Max Carry Weight | 50 |
+| Radioactive Air During Daytime | Disabled |
+| Radiation Clicks (Geiger Counter Only) | Disabled |
+| Anomaly Detector Sound | Disabled |
+
+### Hard preset
+
+| Setting name | Value |
+| ------------ |-------|
+| Player Protection | Average |
+| Bullet Hit Power Factor | 1 |
+| Enemy Dispersion Base | 1.7 |
+| Enemy Dispersion Factor | 1.7 |
+| Stamina Loss Factor | 0.3 |
+| Max Carry Weight | 50 |
+| Radioactive Air During Daytime | Disabled |
+| Radiation Clicks (Geiger Counter Only) | Enabled |
+| Anomaly Detector Sound | Disabled |
+
+## Progression difficulty
+
+This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation.
+
+### Tourist preset
+
+| Setting name | Value |
+| ------------ |-------|
+| Sale Minimum Item Condition | 0 |
+| Earned Goodwill Factor | 1.4 |
+| Money Rewards Factor | 1.25 |
+| Repair Costs Factor | 1 |
+| Upgrade Costs Factor | 1.3 |
+| Trade Price (Sell) Factor | 1.25 |
+| Trade Price (Buy) Factor | 0.75 |
+| Loot Items Chance Factor | 1.5 |
+| Loot Money Factor | 1 |
+| PDA Stash Discovery Chance | 0.4 |
+| Weapon Degradation Factor | 0.5 |
+| Battery Power Consumption Factor | 0.5 |
+| Trader Restock Cycle (hours) | 24 | 
+| Artefact Respawn Chance | 0.3 |
+| Full-percentage Part System | Enabled |
+| Limited Bolts? | Enabled |
+| Outfit Loot Factor | Progressive |
+
+### Scavenger preset
+
+| Setting name | Value |
+| ------------ |-------|
+| Sale Minimum Item Condition | 0 |
+| Earned Goodwill Factor | 1.2 |
+| Money Rewards Factor | 1.1 |
+| Repair Costs Factor | 1.3 |
+| Upgrade Costs Factor | 1.6 |
+| Trade Price (Sell) Factor | 1 |
+| Trade Price (Buy) Factor | 1 |
+| Loot Items Chance Factor | 1 |
+| Loot Money Factor | 0.75 |
+| PDA Stash Discovery Chance | 0.3 |
+| Weapon Degradation Factor | 0.75 |
+| Battery Power Consumption Factor | 0.55 |
+| Trader Restock Cycle (hours) | 48 | 
+| Artefact Respawn Chance | 0.25 |
+| Full-percentage Part System | Enabled |
+| Limited Bolts? | Enabled |
+| Outfit Loot Factor | Progressive |
+
+### Survivalist preset 
+
+| Setting name | Value |
+| ------------ |-------|
+| Sale Minimum Item Condition | 0 |
+| Earned Goodwill Factor | 1 |
+| Money Rewards Factor | 0.9 |
+| Repair Costs Factor | 1.7 |
+| Upgrade Costs Factor | 2 |
+| Trade Price (Sell) Factor | 0.75 |
+| Trade Price (Buy) Factor | 1.25 |
+| Loot Items Chance Factor | 1 |
+| Loot Money Factor | 0.5 |
+| PDA Stash Discovery Chance | 0.2 |
+| Weapon Degradation Factor | 1 |
+| Battery Power Consumption Factor | 1 |
+| Trader Restock Cycle (hours) | 48 | 
+| Artefact Respawn Chance | 0.2 |
+| Full-percentage Part System | Enabled |
+| Limited Bolts? | Enabled |
+| Outfit Loot Factor | Progressive |
