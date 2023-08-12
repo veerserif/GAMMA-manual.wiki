@@ -8,7 +8,14 @@ G.A.M.M.A. is balanced around the Hard/Survivalist presets.
 
 ## Hidden difficulty modifiers
 
-*WIP. need to investigate possible difficulty-based outgoing damage modifiers as well as source of hardcoded trader restock hours.*
+*WIP. need to investigate source of hardcoded trader restock hours.*
+
+There is a hidden outgoing damage multiplier, set according to the chosen difficulty preset, present in the script file <code>grok_bo.script</code>. This file is provided by the mods **Grok's Ballistic Overhaul** and **G.A.M.M.A. Close Quarter Combat**. This multiplier is only present in **G.A.M.M.A. Close Quarter Combat**. This means that at easier difficulty presets, the player will do more damage, and at higher presets, the player will do less damage.
+
+* Easy: x1.3
+* Medium: x1.05
+* Hard: x0.9
+* Master (console-only): x0.8
 
 ## Gameplay difficulty
 
