@@ -14,7 +14,7 @@ G.A.M.M.A. is balanced around the Hard/Survivalist presets.
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
 
-The mod **G.A.M.M.A. Actor Damage Balancer** applies a damage reduction multiplier based on the "Player Protection" setting. At each difficulty it multiplies incoming damage by a flat reduction:
+The mod **G.A.M.M.A. Actor Damage Balancer** applies a damage reduction multiplier based on the "Player Protection" setting. At each difficulty it multiplies incoming damage by a flat multiplier:
 
 * Great ("Easy" preset): x0.65
 * Good ("Medium" preset): x0.8
@@ -65,7 +65,7 @@ The mod **G.A.M.M.A. Actor Damage Balancer** applies a damage reduction multipli
 
 ## Progression difficulty
 
-This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation. Note that the trader restock cycle is hard-coded to 24 hours (+/- 2 hours) regardless of its value here.
+This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation. Note that the trader restock cycle seems to be hard-coded to 24 hours (+/- 2 hours) regardless of its value here, across all difficulty presets.
 
 ### Tourist preset
 
