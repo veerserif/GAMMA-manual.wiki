@@ -1,4 +1,4 @@
-*Last updated 2023-04-14*
+*Last updated 2023-08-12*
 
 G.A.M.M.A. comes with six difficulty presets, three for gameplay difficulty and three for progression difficulty. Since the in-game presets are only for Anomaly, you currently cannot change difficulty after starting a game. Below are the different difficulty settings reproduced in case you do want to tweak or change values after the start of a game.
 
@@ -6,9 +6,20 @@ G.A.M.M.A. comes with six difficulty presets, three for gameplay difficulty and 
 
 G.A.M.M.A. is balanced around the Hard/Survivalist presets.
 
+## Hidden difficulty modifiers
+
+*WIP. need to investigate possible difficulty-based outgoing damage modifiers as well as source of hardcoded trader restock hours.*
+
 ## Gameplay difficulty
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
+
+The mod **G.A.M.M.A. Actor Damage Balancer** applies a damage reduction multiplier based on the "Player Protection" setting. At each difficulty it multiplies incoming damage by a flat reduction:
+
+* Great ("Easy" preset): x0.65
+* Good ("Medium" preset): x0.8
+* Average ("Hard" preset): x1.0
+* Poor: x1.2
 
 ### Easy preset
 
@@ -54,7 +65,7 @@ This dictates things like damage dealt and received by the player, carry weight,
 
 ## Progression difficulty
 
-This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation.
+This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation. Note that the trader restock cycle is hard-coded to 24 hours (+/- 2 hours) regardless of its value here.
 
 ### Tourist preset
 
