@@ -17,18 +17,21 @@ There is a hidden outgoing damage multiplier, set according to the chosen diffic
 * Hard: x0.9
 * Master (console-only): x0.8
 
-This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing this hidden damage multiplier without starting a new game.
+The mod **G.A.M.M.A. Actor Damage Balancer** also applies a damage reduction multiplier based on the difficulty setting. At each difficulty it multiplies incoming damage by a flat multiplier:
+
+* Easy: x0.65
+* Medium: x0.8
+* Hard: x1.0
+* Master (console-only): x1.2
+
+
+This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing these hidden damage multipliers without starting a new game.
 
 ## Gameplay difficulty
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
 
-The mod **G.A.M.M.A. Actor Damage Balancer** applies a damage reduction multiplier based on the "Player Protection" setting. At each difficulty it multiplies incoming damage by a flat multiplier:
-
-* Great ("Easy" preset): x0.65
-* Good ("Medium" preset): x0.8
-* Average ("Hard" preset): x1.0
-* Poor: x1.2
+Note that, due to the G.A.M.M.A. Actor Damage Balancer script, the "Player Protection" value is completely overwritten and has little to no impact on gameplay.
 
 ### Easy preset
 
