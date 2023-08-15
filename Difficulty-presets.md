@@ -17,6 +17,8 @@ There is a hidden outgoing damage multiplier, set according to the chosen diffic
 * Hard: x0.9
 * Master (console-only): x0.8
 
+This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing this hidden damage multiplier without starting a new game.
+
 ## Gameplay difficulty
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
