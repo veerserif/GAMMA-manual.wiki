@@ -77,7 +77,7 @@ Note that, due to the G.A.M.M.A. Actor Damage Balancer script, the "Player Prote
 
 ## Progression difficulty
 
-This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation. Note that the trader restock cycle seems to be hard-coded to 24 hours (+/- 2 hours) regardless of its value here, across all difficulty presets.
+This dictates things like trade prices, mechanic prices, loot chances, goodwill gain, quest rewards and weapon degradation. Note that due to a current bug, the trader restock cycle is actually half of whatever the "Trader Restock Cycle" setting is - on Tourist, the setting is 24 while vendors will actually restock after 12 hours, and so on.
 
 ### Tourist preset
 
