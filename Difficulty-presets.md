@@ -24,8 +24,9 @@ The mod **G.A.M.M.A. Actor Damage Balancer** also applies a damage reduction mul
 * Hard: x1.0
 * Master (console-only): x1.2
 
-
 This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing these hidden damage multipliers without starting a new game.
+
+> The settings "Player Protection" and "Bullet Hit Power Factor" have **no effect** on gameplay in G.A.M.M.A. "Player Protection" **does not** increase damage done by anyone. Both of these settings are totally overwritten by the hidden multipliers listed above.
 
 ## Gameplay difficulty
 
