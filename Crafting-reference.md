@@ -21,3 +21,21 @@ The game will preferentially use low-condition items for crafting first. Conditi
 | Veles detectors | Expert tools | Expert electronics | 1x Bear detector, 20x Resistors, 17x Transistors, 15x Capacitors |
 | Svarog detector | Expert tools | Expert electronics | 1x Veles detector, 28x Resistors, 31x Transistors, 23x Capacitors |
 | PDA (Version 3.1) | Expert tools | Expert electronics | 1x PDA (Version 2.0), 13x Resistors, 15x Transistors, 16x Capacitors |
+
+### Equipment
+
+| Item | Toolkit needed | Recipe needed | Components needed |
+| :--- | :------------- | :------------ | :----------- |
+| Backpack | Basic tools | Basic equipment  | 3x Sewing thread, 4x Cloth sheets, 4x Durable textiles |
+| Hunter's backpack | Basic tools | Basic equipment | 1x Backpack, 8x Sewing thread, 5x Swiss knife, 1x Hunting knife |
+| Camping backpack | Basic tools | Basic equipment | 1x Backpack, 8x Sewing thread, 8x Durable textiles, 4x Cloth sheets (Synthetic) |
+| Travel backpack | Advanced tools | Advanced equipment | 1x Camping backpack, 10x Sewing thread, 10x Mil-spec textiles, 10x Durable textiles |
+| Combat backpack | Advanced tools | Advanced equipment | 1x Travel backpack, 12x Sewing thread, 13x Mil-spec textiles, 12x Durable textiles |
+| Tourist backpack | Expert tools | Expert equipment | 1x Combat backpack, 14x Sewing thread, 10x Cloth sheets, 15x Cloth sheets (Synthetic) |
+| Field cooking kit | Basic tools | Basic equipment | 2x Cutlery, 2x Metal scrap |
+| Multi-fuel stove | Advanced tools | Advanced equipment | 5x Field cooking kit, 1x Gas balloon, 10x Metal scrap, 5x Fasteners |
+| Sleeping bag | Basic tools | Basic equipment | 3x Sewing thread, 2x Durable textiles, 2x Mil-spec textiles |
+| Compression bag | Basic tools | Basic equipment | 3x Sewing thread, 2x Durable textiles, 2x Mil-spec textiles |
+| Tent | Basic tools | Basic equipment | 6x Rope, 3x Wooden parts, 6x Mil-spec textiles, 2x Ball-peen hammer |
+| Multitool | Basic tools | Basic equipment | 4x Metal scrap, 4x Fasteners, 1x Swiss knife, 1x Ball-peen hammer |
+| Binoculars | Basic tools | Basic equipment | 2x Welding goggles, 4x Telescoping mirror, 4x Metal scrap |
