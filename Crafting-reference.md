@@ -39,3 +39,24 @@ The game will preferentially use low-condition items for crafting first. Conditi
 | Tent | Basic tools | Basic equipment | 6x Rope, 3x Wooden parts, 6x Mil-spec textiles, 2x Ball-peen hammer |
 | Multitool | Basic tools | Basic equipment | 4x Metal scrap, 4x Fasteners, 1x Swiss knife, 1x Ball-peen hammer |
 | Binoculars | Basic tools | Basic equipment | 2x Welding goggles, 4x Telescoping mirror, 4x Metal scrap |
+
+### Belt attachments (non-artefact)
+
+| Item | Toolkit needed | Recipe needed | Components needed |
+| :--- | :------------- | :------------ | :----------- |
+| Surge suppressor | Basic tools | Basic equipment | 4x Metal scrap, 6x Resistors, 4x Fasteners, 3x Insulating constantan inserts |
+| Aluminium frames | Basic tools | Basic equipment | 6x Metal scrap, 4x Fasteners, 6x Durable textiles, 3x Carbon nanotube layers w/ Kevlar-49 fabrics |
+| Titanium grid | Basic tools | Basic equipment | 6x Metal scrap, 4x Fasteners, 4x Durable textiles, 3x Kevlar AP and steel plates
+| Freon emission module | Advanced tools | Basic equipment | 4x Fasteners, 4x Mil-spec textiles, 5x PVC/Rubber coated fabrics, 4x Layered fire retardant fabrics
+| Body cooler | Advanced tools | Basic equipment | 5x Metal scrap, 4x Fasteners, 4x Mil-spec textiles, 4x Insulating magnesium grid and inserts
+| Camelbak | Advanced tools | Basic equipment | 5x metal scrap, 4x Fasteners, 4x Mil-spec textiles, 4x Grade-B polyethylene plates
+| Improved kevlar plates and attachments | Basic tools | Basic equipment | 1x Kevlar plates, 8x Carbon fibre layers, 8x PVC/Rubber coated fabrics,  4x Insulating constantan inserts |
+| Improved surge suppressor | Advanced tools | Advanced equipment | 1x Surge suppressor, 12x Resistors, 8x Metal scrap, 5x Activated carbon cloth (ACC) fabrics | 
+| Improved aluminium frames | Advanced tools | Advanced equipment | 1x Aluminium frame, 7x Fasteners, 8x Mil-spec textiles, 5x Carbon nanotube layers w/ Kevlar-29 |
+| Improved titanium grid | Advanced tools | Advanced equipment | 1x Titanium grid, 6x Metal scrap, 9x Fasteners, 6x Insulating reinforced magnesium-oxide grid |
+| Improved freon emission module | Advanced tools | Advanced equipment | 1x Freon emission module, 6x Metal scrap, 6x Layered chemical/shock retardant fabrics, 8x PVC/carbon-fibre fabrics |
+| Improved body cooler | Advanced tools | Advanced equipment | 1x Body cooler, 8x Metal scrap, 9x Fasteners, 6x Insulating reinforced magnesium-oxide grid |
+| Improved Camelbak | Advanced tools | Advanced equipment | 1x Camelback, 6x Grade-A polyethylene plates, 5x Polyethylene armor plates (Improvised), 5x PBI-blended fabrics w/ polyester treatment |
+| Carbon steel plates | Advanced tools | Advanced equipment | 1x Improved kevlar plates, 5x Grade-B polyethylene plates, 9x Polyethylene lightweight armor plates, 9x Reinforced carbon fibre layers |
+| Improved carbon steel plates | Expert tools | Expert equipment | 1x Carbon steel plates, 6x Kevlar AP plates w/ reinforced titanium composite, 10x Carbon nanotube layers w/ Kevlar-49 fabrics, 10x Carbon nanotube layers w/ Kevlar-29 fabrics (Reinforced)
+
