@@ -1,0 +1,6 @@
+{| class="sortable"
+|-
+! Item !! Outputs
+|-
+| Test || 2x TestA 3x TestB
+|}
