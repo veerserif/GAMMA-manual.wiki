@@ -18,8 +18,8 @@ All of these keybinds can be changed in `Settings > Controls > Keybinds`. Mouse 
 | Left Shift | Walk/low crouch |
 | X | Sprint |
 | Left Ctrl | Crouch |
-| Tab | Open PDA |
-| Caps Lock | Detector |
+| Tab | Open inventory |
+| Caps Lock | Open PDA |
 | Left mouse button | Shoot/Attack |
 | Right mouse button | Aim |
 | Middle mouse button | Quick melee |
@@ -29,9 +29,10 @@ All of these keybinds can be changed in `Settings > Controls > Keybinds`. Mouse 
 | 3 | Weapon (primary slot) |
 | 4 | Weapon (vision slot) |
 | 5 | Bolt |
-| 6 | Switch scope |
-| 7 | Switch silencer | 
-| 8 | Geiger counter |
+| 6 | Detector |
+| 7 | Switch silencer _(need to check)_ | 
+| 8 | Geiger counter _(need to check)_ |
+| 0 | Toggle fire mode |
 | F1-F4 | Item quick use |
 | F5 | Quicksave |
 | F9 | Quickload |
@@ -41,10 +42,13 @@ All of these keybinds can be changed in `Settings > Controls > Keybinds`. Mouse 
 | U | Unload all guns |
 | G | Grenade quick-throw |
 | L | Flashlight on/off |
+| N | NVG Gain adjustment |
+| N (hold | NVG on/off |
+| M | Toggle NVG scope |
 | L (hold) | Weapon laser on/off |
 | V | Underbarrel grenade launcher/secondary scope toggle |
 | C | Companion wheel |
-| J | Teleport companions
+| J | Teleport companions |
 | I | Inventory |
 | K | Skills menu |
 | H | Cycle body health HUD |
