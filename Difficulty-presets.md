@@ -17,14 +17,14 @@ There is a hidden outgoing damage multiplier, set according to the chosen diffic
 * Hard: x0.9
 * Master (console-only): x0.8
 
-The mod **G.A.M.M.A. Actor Damage Balancer** also applies a damage reduction multiplier based on the difficulty setting. At each difficulty it multiplies incoming damage by a flat multiplier:
+The mod **G.A.M.M.A. Actor Damage Balancer** also applies a damage reduction multiplier based on the difficulty setting, specifically the "Player Protection" value of each preset. At each difficulty it multiplies incoming damage by a flat multiplier:
 
 * Easy: x0.65
 * Medium: x0.8
 * Hard: x1.0
 * Master (console-only): x1.2
 
-This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing these hidden damage multipliers without starting a new game.
+This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing the hidden outgoing damage multiplier without starting a new game.
 
 > The setting "Bullet Hit Power Factor" has **no effect** on gameplay in G.A.M.M.A. "Player Protection" **does not** increase damage done by anyone. Both of these settings are totally overwritten by the hidden multipliers listed above.
 
@@ -32,7 +32,7 @@ This difficulty number (and therefore damage multiplier) is set at the **start o
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
 
-<!--Note that, due to the G.A.M.M.A. Actor Damage Balancer script, the "Player Protection" value is completely overwritten and has little to no impact on gameplay.-->
+*WIP: Investigate if player protection factor can be dynamically changed mid-playthrough.*
 
 ### Easy preset
 
