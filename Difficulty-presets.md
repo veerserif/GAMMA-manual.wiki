@@ -102,6 +102,11 @@ This dictates things like trade prices, mechanic prices, loot chances, goodwill 
 | Limited Bolts? | Enabled |
 | Outfit Loot Factor | Progressive |
 
+Hidden, unchangeable settings:
+
+* `scope_chance = 0.15` This gives players a 15% chance to find scopes on stalkers' weapons
+* `arty_chance = 0.30` *Undocumented*
+
 ### Scavenger preset
 
 | Setting name | Value |
@@ -124,6 +129,11 @@ This dictates things like trade prices, mechanic prices, loot chances, goodwill 
 | Limited Bolts? | Enabled |
 | Outfit Loot Factor | Progressive |
 
+Hidden, unchangeable settings:
+
+* `scope_chance = 0.07` This gives players a 7% chance to find scopes on stalkers' weapons
+* `arty_chance = 0.25` *Undocumented*
+
 ### Survivalist preset 
 
 | Setting name | Value |
@@ -145,3 +155,8 @@ This dictates things like trade prices, mechanic prices, loot chances, goodwill 
 | Full-percentage Part System | Enabled |
 | Limited Bolts? | Enabled |
 | Outfit Loot Factor | Progressive |
+
+Hidden, unchangeable settings:
+
+* `scope_chance = 0.03` This gives players a 3% chance to find scopes on stalkers' weapons
+* `arty_chance = 0.20` *Undocumented*
