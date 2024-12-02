@@ -1,12 +1,8 @@
 One of G.A.M.M.A.'s core features is its reliance on crafting systems introduced by Anomaly. The main method of progression involves players finding tools and repair parts, scrounging weapons and armor from dead enemies or stashes, then fixing them up to full working condition. Therefore, it is important for you to understand how these systems work in order to make any kind of progress in the game.
 
-# Useful links
-
-* Aldourien's visual repair guides for [weapons](https://discord.com/channels/912320241713958912/976570969768476753/978759412724420628) and [armor](https://discord.com/channels/912320241713958912/976570969768476753/978822134635827220)
-
 # Tools
 
-There are three major categories of crafting gear: **toolkits**, **weapon and armor kits** and **gear repair kits**. The game does not call them by these names, but just to keep things clear, I will.
+There are three major categories of crafting gear: **toolkits**, **repair kits** and **cleaning kits**. The game does not call them by these names, but just to keep things clear, I will.
 
 **Toolkits** come in five kinds: Basic, Advanced, Expert, Gunsmithing and Drugmaking. Toolkits allow you to open up a portable workbench screen, enabling you to craft new items and also to replace parts inside weapons and armor. These *cannot* be crafted, and must be found in stashes.
 
@@ -17,9 +13,9 @@ Each tool type gates crafting of an entire category of recipes - Basic tools all
 
 **Weapon and armor kits** come in several varieties, and differ by tier. These kits have a few uses: first, they can raise the condition of compatible weapons or armor with no minimum. Second, they can be used inside the workbench interface to replace parts inside weapons, helmets and suits. Each kit has a limited number of charges, and they are expensive both to make and to buy. More advanced weapon and armor kits can be bought as mechanic supply levels rise. Each time a kit is used to clean an item, one charge will be used. Using a kit to swap parts in a workbench _does not_ consume charges. These kits can be found in stashes, bought from mechanics, or crafted by players.
 
-There are six kinds of weapon kits: handgun, historic, advanced, army rifle, heavy and universal. The Universal kit is unique as it can be used to *repair* any weapon, but cannot be used in a workshop to replace parts inside guns. The Universal kit also cannot clean parts inside weapons, and can only be used on guns with a minimum condition of 20% or higher. Weapon kits have one more ability: if a gun is completely missing a part, one charge of the kit can be used to replace that part with one in near-new condition.
+There are four kinds of weapon kits: type A, B, C and D kits. Every gun uses one of these four kits. These weapon kits allow you to swap parts at a workbench, and repair parts inside a gun at any condition.
 
-There are four kinds of armor kits: light, medium, heavy and exo. These kits are used both to repair helmets and suits, and for use in a workshop to replace parts inside helmets and suits. Since helmets and suits cannot be "missing" a part, their use is largely limited to repairing armor and allowing you to replace parts in a workbench.
+There are four kinds of armor kits: light, medium, heavy and exo. These kits are used both to repair helmets and suits, and for use in a workshop to replace parts inside helmets and suits. Since helmets and suits cannot be "missing" a part, their use is largely limited to repairing armor and allowing you to replace parts in a workbench. The light, medium and heavy kits can be crafted or bought. The exo repair kit must be crafted after finding its recipe, which is a 4% drop from high-ranking stalkers.
 
 ![An image of all the weapon and armor kits in GAMMA.](https://github.com/veerserif/GAMMA-manual/blob/master/images/crafting/gearkits.jpg?raw=true)<br/>
 *Kits outlined in white are weapon kits. The "Helmet" kit shown here is not actually used in the game.*
