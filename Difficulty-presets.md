@@ -1,4 +1,4 @@
-*Last updated 2023-08-12*
+*Last updated 2025-05-01*
 
 G.A.M.M.A. comes with six difficulty presets, three for gameplay difficulty and three for progression difficulty. Since the in-game presets are only for Anomaly, you currently cannot change difficulty after starting a game. Below are the different difficulty settings reproduced in case you do want to tweak or change values after the start of a game.
 
@@ -7,8 +7,6 @@ G.A.M.M.A. comes with six difficulty presets, three for gameplay difficulty and 
 G.A.M.M.A. is balanced around the Hard/Survivalist presets.
 
 ## Hidden difficulty modifiers
-
-*WIP. need to investigate source of hardcoded trader restock hours.*
 
 There is a hidden outgoing damage multiplier, set according to the chosen difficulty preset, present in the script file <code>grok_bo.script</code>. This file is provided by the mods **Grok's Ballistic Overhaul** and **G.A.M.M.A. Close Quarter Combat**. This multiplier is only present in **G.A.M.M.A. Close Quarter Combat**. This means that at easier difficulty presets, the player will do more damage, and at higher presets, the player will do less damage.
 
@@ -26,13 +24,13 @@ The mod **G.A.M.M.A. Actor Damage Balancer** also applies a damage reduction mul
 
 This difficulty number (and therefore damage multiplier) is set at the **start of the game**, according to your chosen difficulty preset. There is no way of changing the hidden outgoing damage multiplier without starting a new game.
 
-> The setting "Bullet Hit Power Factor" has **no effect** on gameplay in G.A.M.M.A. "Player Protection" **does not** increase damage done by anyone. Both of these settings are totally overwritten by the hidden multipliers listed above.
+> The setting "Bullet Hit Power Factor" has **only affects player damage to mutants** in G.A.M.M.A. "Player Protection" **does not** increase damage done by anyone. Both of these systems are totally overwritten by the hidden multipliers listed above.
 
 ## Gameplay difficulty
 
 This dictates things like damage dealt and received by the player, carry weight, stamina loss, and how easy it is to detect radiation and anomalies.
 
-*WIP: Investigate if player protection factor can be dynamically changed mid-playthrough.*
+> The setting "Bullet Hit Power Factor" has **only affects player damage to mutants** in G.A.M.M.A.
 
 ### Easy preset
 
